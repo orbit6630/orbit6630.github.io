@@ -1,0 +1,828 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>诱受菊花痒养成系统鸡米饭_角色扮演沙盒养成_鸡米饭系统玩法攻略</title>
+<meta name="description" content="诱受菊花痒养成系统鸡米饭官方站，介绍角色扮演沙盒养成玩法、系统规则、养成路线与鸡米饭互动体验，提供新手指引与内容筛选。">
+<meta name="keywords" content="诱受菊花痒养成系统鸡米饭,角色扮演沙盒养成,鸡米饭系统玩法攻略">
+<meta name="theme-color" content="#241a2e">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"诱受菊花痒养成系统鸡米饭",
+  "url":"https://example.com/",
+  "description":"诱受菊花痒养成系统鸡米饭官方站，介绍角色扮演沙盒养成玩法、系统规则与鸡米饭互动体验。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"诱受菊花痒养成系统鸡米饭"}
+}
+</script>
+<style>
+:root{
+  --ink:#241a2e;
+  --ink-soft:#4a3c58;
+  --plum:#7a3f8f;
+  --plum-deep:#5a2a6b;
+  --rose:#e0668f;
+  --amber:#e8a33d;
+  --mint:#3f9c8a;
+  --paper:#f7f3fa;
+  --card:#ffffff;
+  --line:#e3d8ec;
+  --shadow:0 10px 30px rgba(58,33,74,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--plum-deep);text-decoration:none;}
+a:hover,a:focus{color:var(--rose);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px;}
+::selection{background:var(--rose);color:#fff;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--plum);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:12px;top:12px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,243,250,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.8rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:1.05rem;font-weight:800;letter-spacing:.5px;color:var(--plum-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo:hover{text-decoration:none;color:var(--plum);}
+.logo-mark{
+  width:34px;height:34px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--rose),var(--plum) 60%,var(--amber));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.45rem .8rem;font:inherit;font-weight:600;color:var(--ink);cursor:pointer;
+}
+.site-nav{display:flex;gap:.2rem;flex-wrap:wrap;}
+.site-nav a{
+  padding:.4rem .75rem;border-radius:10px;color:var(--ink-soft);font-weight:600;font-size:.92rem;
+}
+.site-nav a:hover,.site-nav a:focus{background:#efe6f6;text-decoration:none;color:var(--plum-deep);}
+.site-nav a.active{background:var(--plum);color:#fff;}
+
+@media (max-width:760px){
+  .nav-toggle{display:block;}
+  .site-nav{
+    display:none;width:100%;flex-direction:column;gap:.15rem;
+    padding:.6rem;background:#fff;border:1px solid var(--line);border-radius:16px;
+    box-shadow:var(--shadow);
+  }
+  .site-nav.open{display:flex;}
+  .site-nav a{padding:.65rem .9rem;}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(900px 480px at 78% 12%,rgba(232,163,61,.35),transparent 62%),
+    radial-gradient(700px 420px at 12% 88%,rgba(224,102,143,.42),transparent 64%),
+    linear-gradient(150deg,#2b1c39,#4a2459 48%,#6d3272);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+  padding:4.2rem 0 4.6rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.55rem);line-height:1.32;margin:.6rem 0 .9rem;letter-spacing:.5px;}
+.hero h1 span{color:var(--amber);}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.32);
+  padding:.32rem .85rem;border-radius:999px;
+}
+.hero p{color:#efe4f5;font-size:1rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.72rem 1.5rem;font-weight:700;font-size:.95rem;border:1px solid transparent;
+  cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--amber);color:#2b1c39;}
+.btn-primary:hover{background:#f2b757;transform:translateY(-2px);box-shadow:0 10px 24px rgba(232,163,61,.4);text-decoration:none;color:#2b1c39;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.hero-card{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);
+  border-radius:24px;padding:1.3rem;box-shadow:0 24px 60px rgba(0,0,0,.28);
+  transform:perspective(900px) rotateY(-4deg) rotateX(2deg);
+  transition:transform .5s;
+}
+.hero-card:hover{transform:perspective(900px) rotateY(0) rotateX(0);}
+.hero-card img{border-radius:16px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem;text-align:center;}
+.hero-stats b{display:block;font-size:1.25rem;color:var(--amber);}
+.hero-stats span{font-size:.76rem;color:#e6d9ef;}
+
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;padding:2.8rem 0 3.2rem;gap:1.6rem;}
+  .hero-card{transform:none;}
+}
+
+/* sections */
+section{padding:3.4rem 0;}
+.sec-head{max-width:760px;margin-bottom:2rem;}
+.sec-head .kicker{color:var(--rose);font-weight:800;font-size:.82rem;letter-spacing:2px;}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin:.35rem 0 .6rem;line-height:1.4;}
+.sec-head p{color:var(--ink-soft);margin:0;}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);border-color:#d7c2e6;box-shadow:0 18px 40px rgba(58,33,74,.16);}
+.card-icon{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  font-size:1.25rem;margin-bottom:.7rem;background:#f2e9f9;color:var(--plum);
+}
+.card h3{font-size:1.06rem;margin:0 0 .5rem;}
+.card p{color:var(--ink-soft);font-size:.93rem;margin:0;}
+
+/* system rules */
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1.1rem;counter-reset:r;}
+.rule{
+  position:relative;background:#fff;border:1px solid var(--line);border-left:5px solid var(--rose);
+  border-radius:14px;padding:1.1rem 1.1rem 1.1rem 1.1rem;
+}
+.rule::before{
+  counter-increment:r;content:counter(r,decimal-leading-zero);
+  font-weight:800;color:var(--plum);font-size:.85rem;display:block;margin-bottom:.3rem;
+}
+.rule h3{font-size:1rem;margin:0 0 .4rem;}
+.rule p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* process timeline */
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:1rem;}
+.step{background:linear-gradient(180deg,#fff,#fbf7fe);border:1px dashed #d9c7e6;border-radius:16px;padding:1.1rem;}
+.step b{color:var(--mint);font-size:.82rem;letter-spacing:1px;}
+.step h3{font-size:1rem;margin:.3rem 0 .4rem;}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* 鸡米饭 feature block */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+@media (max-width:880px){.split{grid-template-columns:1fr;}}
+.split img{border-radius:20px;box-shadow:var(--shadow);width:100%;aspect-ratio:4/3;object-fit:cover;}
+.tag-row{display:flex;gap:.5rem;flex-wrap:wrap;margin:.9rem 0 1.2rem;}
+.tag{background:#f2e9f9;color:var(--plum-deep);font-size:.8rem;font-weight:700;padding:.28rem .8rem;border-radius:999px;}
+.ticks{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;}
+.ticks li{position:relative;padding-left:1.7rem;color:var(--ink-soft);font-size:.94rem;}
+.ticks li::before{content:"✔";position:absolute;left:0;color:var(--mint);font-weight:800;}
+
+/* filter */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem;}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.45rem .5rem .45rem 1rem;flex:1 1 260px;box-shadow:var(--shadow);
+}
+.search-box input{border:0;outline:0;font:inherit;flex:1;background:transparent;color:var(--ink);padding:.3rem 0;}
+.search-box input::placeholder{color:#9b8aa8;}
+.search-box button{
+  border:0;background:var(--plum);color:#fff;border-radius:999px;padding:.5rem 1.1rem;
+  font:inherit;font-weight:700;font-size:.86rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--plum-deep);}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font:inherit;font-size:.85rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--plum);color:var(--plum-deep);}
+.chip.on{background:var(--plum);color:#fff;border-color:var(--plum);}
+.result-hint{font-size:.86rem;color:var(--ink-soft);margin:0 0 1rem;}
+.no-result{display:none;padding:1.6rem;text-align:center;border:1px dashed var(--line);border-radius:16px;color:var(--ink-soft);background:#fff;}
+.no-result.show{display:block;}
+
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.2rem;}
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.post:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(58,33,74,.15);}
+.post img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.post-body{padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.post .meta{font-size:.78rem;color:var(--rose);font-weight:700;letter-spacing:.5px;}
+.post h3{font-size:1.02rem;margin:0;line-height:1.5;}
+.post p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1;}
+.post-actions{display:flex;gap:.5rem;align-items:center;padding-top:.4rem;flex-wrap:wrap;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+  font:inherit;font-size:.82rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.act:hover{border-color:var(--rose);color:var(--rose);}
+.act.liked{background:#fdeaf1;border-color:var(--rose);color:#c8406f;}
+.act.saved{background:#eaf6f3;border-color:var(--mint);color:#2c7b6d;}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:900px;}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;
+  transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--plum);}
+.faq summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--plum);font-weight:800;flex:0 0 auto;}
+.faq details[open] summary::after{content:"－";}
+.faq p{margin:0 0 .95rem;color:var(--ink-soft);font-size:.93rem;}
+
+/* stats band */
+.band{
+  background:linear-gradient(120deg,#3b2350,#6d3272);
+  color:#fff;border-radius:22px;padding:2rem;display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:1.2rem;text-align:center;
+}
+.band b{display:block;font-size:1.7rem;color:var(--amber);line-height:1.4;}
+.band span{font-size:.86rem;color:#e6d9ef;}
+
+/* footer */
+.site-footer{background:#241a2e;color:#cfc1db;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+@media (max-width:800px){.footer-grid{grid-template-columns:1fr;}}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem;}
+.site-footer a{color:#cfc1db;}
+.site-footer a:hover{color:var(--amber);}
+.site-footer p{font-size:.88rem;}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#a493b3;}
+.disclaimer{font-size:.8rem;color:#a493b3;margin-top:.5rem;}
+
+/* floating */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--plum);color:#fff;border:0;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(90,42,107,.36);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#241a2e;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 14px 34px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(36,26,46,.62);display:none;place-items:center;
+  z-index:100;padding:1rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:20px;max-width:480px;width:100%;padding:1.6rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin:0 0 .6rem;font-size:1.1rem;}
+.modal p{color:var(--ink-soft);font-size:.92rem;margin:0 0 1rem;}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;
+  font:inherit;font-size:.92rem;margin-bottom:.8rem;color:var(--ink);resize:vertical;
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap;}
+.btn-sm{padding:.55rem 1.1rem;font-size:.88rem;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark">菊</span>
+      诱受菊花痒养成系统鸡米饭
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#intro">系统简介</a>
+      <a href="#rules">养成规则</a>
+      <a href="#route">成长路线</a>
+      <a href="#jimifan">鸡米饭</a>
+      <a href="#entries">内容库</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">角色扮演沙盒养成</span>
+        <h1>诱受菊花<span>菊花痒</span>养成系统鸡米饭</h1>
+        <p>一套以角色状态、互动反馈与食谱养成为核心的轻量沙盒系统。玩家通过日常养成、情绪调节与鸡米饭补给，逐步解锁更长的情感线路与场景分支。系统强调温和、自愿与可暂停，所有进度均可自由回档。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entries">浏览内容库</a>
+          <a class="btn btn-ghost" href="#rules">查看系统规则</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80" alt="诱受菊花痒养成系统鸡米饭的暖色系养成场景示意图" loading="eager">
+        <div class="hero-stats">
+          <div><b>12</b><span>养成路线</span></div>
+          <div><b>36</b><span>互动事件</span></div>
+          <div><b>8</b><span>鸡米饭配方</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">OVERVIEW</div>
+        <h2>什么是诱受菊花痒养成系统鸡米饭</h2>
+        <p>它不是一个单纯的数值游戏，而是一套围绕“角色感受—系统反馈—食谱补给”循环设计的沙盒养成框架。角色会记录每一次互动产生的情绪值、亲密值与饱腹值，三条数值线互相影响，构成独有的节奏感。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon">🌸</div>
+          <h3>状态感知系统</h3>
+          <p>角色的菊花痒状态以轻度、中度、舒缓三个阶段呈现，系统根据时段、互动频率与情绪波动自动调节，避免长时间高强度推进，让体验保持舒缓可控。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🍚</div>
+          <h3>鸡米饭补给机制</h3>
+          <p>鸡米饭既是养成道具，也是剧情信物。不同的配料会触发不同对话，给角色带来饱腹与安心感，是解锁深层线路最稳定的方式之一。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🎭</div>
+          <h3>角色扮演沙盒</h3>
+          <p>支持自定义称呼、语气与场景偏好。你可以选择慢热温情、轻快日常或静默陪伴，角色会记住你的选择并在后续事件中呼应。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🕯️</div>
+          <h3>温和边界设计</h3>
+          <p>系统内置随时暂停、快速回档与情绪降温提示。任何互动都可以被中断，养成进度不会因为中断而丢失，保障整体节奏舒适。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">📈</div>
+          <h3>可视成长曲线</h3>
+          <p>亲密值、信任值与厨艺值以曲线形式呈现，帮助玩家直观判断当前所处阶段，避免在单一路线上过度消耗资源。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">🧭</div>
+          <h3>路线分支引导</h3>
+          <p>每完成一次鸡米饭补给，系统会给出两到三个可选分支提示，玩家可以依据角色当前状态选择更合适的养成方向。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="rules">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">SYSTEM RULES</div>
+        <h2>养成系统的六条核心规则</h2>
+        <p>理解规则比记住数值更重要。以下六条是诱受菊花痒养成系统鸡米饭的底层逻辑，也是新玩家最容易忽略的部分。</p>
+      </div>
+      <div class="rules">
+        <article class="rule">
+          <h3>数值不叠加，只轮换</h3>
+          <p>同一时段只能推进一条主线数值，连续进行同类互动会触发疲劳修正，效率降低三成。建议交替安排鸡米饭补给与情绪对话。</p>
+        </article>
+        <article class="rule">
+          <h3>鸡米饭有最佳食用窗口</h3>
+          <p>角色情绪值处于中段时，鸡米饭提供的亲密加成最高；情绪过低时只回饱腹，过高时则转为轻量对话，不再增加亲密值。</p>
+        </article>
+        <article class="rule">
+          <h3>痒感阶段与信任值挂钩</h3>
+          <p>信任值不足时强行推进痒感阶段会触发角色回避，导致本时段互动收益归零。请优先通过日常陪伴积累信任值。</p>
+        </article>
+        <article class="rule">
+          <h3>回档不限次数</h3>
+          <p>系统保留最近二十次关键节点，可随时回档重选分支。回档不会清空已解锁的食谱与场景，安心试错即可。</p>
+        </article>
+        <article class="rule">
+          <h3>配方解锁有前置条件</h3>
+          <p>八种鸡米饭配方按亲密值梯度解锁，其中两款隐藏配方需要在特定情绪窗口下制作，条件会在烹饪界面以暗色提示。</p>
+        </article>
+        <article class="rule">
+          <h3>暂停即保存</h3>
+          <p>任何时候点击暂停，系统立刻写入当前状态并停用痒感计时器。中途退出不会产生任何惩罚，也不会降低角色好感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="route" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">GROWTH ROUTE</div>
+        <h2>从初识到深层的四步成长路线</h2>
+        <p>多数玩家在第一次接触角色扮演沙盒养成时，容易在前期把资源集中在单一数值上。按照下面的顺序推进，会让鸡米饭的作用发挥得更充分。</p>
+      </div>
+      <div class="timeline">
+        <div class="step">
+          <b>STEP 01 / 初识</b>
+          <h3>建立基础信任</h3>
+          <p>用轻量对话与日常陪伴把信任值推到中段，此阶段不建议频繁递送鸡米饭，避免浪费配方。约三到五个事件即可完成。</p>
+        </div>
+        <div class="step">
+          <b>STEP 02 / 熟悉</b>
+          <h3>解锁基础食谱</h3>
+          <p>信任值达标后开启鸡米饭烹饪界面，优先制作最基础的三款配饭，用来稳定饱腹值，为后续痒感阶段打下体力基础。</p>
+        </div>
+        <div class="step">
+          <b>STEP 03 / 靠近</b>
+          <h3>情绪窗口配合</h3>
+          <p>在情绪值中段时段安排互动，痒感阶段会平缓推进，角色反馈更活跃。此时系统会开放两条额外对话分支。</p>
+        </div>
+        <div class="step">
+          <b>STEP 04 / 深层</b>
+          <h3>隐藏场景开启</h3>
+          <p>亲密值与厨艺值同时达标后，隐藏鸡米饭配方与深层场景陆续解锁，角色会根据过去的选择呈现不同的收尾方式。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="jimifan">
+    <div class="wrap split">
+      <div>
+        <div class="sec-head" style="margin-bottom:1rem">
+          <div class="kicker">CHICKEN RICE RITUAL</div>
+          <h2>鸡米饭：系统里最温柔的推进方式</h2>
+          <p>在整个养成系统中，鸡米饭承担的是“缓冲带”的角色。它不直接提升痒感阶段，而是通过饱腹与安心感抬高情绪基线，让后续互动更自然。</p>
+        </div>
+        <div class="tag-row">
+          <span class="tag">慢炖鸡腿饭</span>
+          <span class="tag">葱油鸡丝饭</span>
+          <span class="tag">姜黄鸡油饭</span>
+          <span class="tag">菌菇鸡粒饭</span>
+          <span class="tag">番茄鸡肉烩饭</span>
+        </div>
+        <ul class="ticks">
+          <li>每份鸡米饭对应一段专属对话，角色会记住你上一次递送的配方。</li>
+          <li>连续三次使用同一配方会触发“腻味”修正，饱腹收益递减，请轮换搭配。</li>
+          <li>在夜间时段递送热饭，安心感加成最高，有助于稳定情绪值波动。</li>
+          <li>厨艺值越高，配饭的品质等级越稳定，隐藏配方的触发概率随之提升。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=80" alt="诱受菊花痒养成系统鸡米饭中的鸡肉米饭配餐实物图" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="stats">
+    <div class="wrap">
+      <div class="band">
+        <div><b>12</b><span>可玩养成路线</span></div>
+        <div><b>36</b><span>分支互动事件</span></div>
+        <div><b>8</b><span>鸡米饭配方</span></div>
+        <div><b>4.8</b><span>玩家节奏评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="entries">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">CONTENT LIBRARY</div>
+        <h2>内容库：攻略、解析与体验记录</h2>
+        <p>按标签筛选或直接搜索，快速定位你需要的养成资料。所有条目均围绕诱受菊花痒养成系统鸡米饭的玩法边界展开。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索内容</label>
+          <input id="searchInput" type="search" placeholder="搜索：鸡米饭、痒感阶段、回档、配方…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="标签筛选">
+          <button class="chip on" data-tag="all">全部</button>
+          <button class="chip" data-tag="攻略">攻略</button>
+          <button class="chip" data-tag="解析">解析</button>
+          <button class="chip" data-tag="配方">配方</button>
+          <button class="chip" data-tag="体验">体验</button>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint">共 6 条内容</p>
+
+      <div class="posts" id="posts">
+        <article class="post" data-tag="攻略" data-key="新手入门 信任值 鸡米饭 痒感阶段 起步">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="新手起步阶段鸡米饭补给与信任值建立示意图" loading="lazy">
+          <div class="post-body">
+            <span class="meta">攻略 · 2026年12月3日</span>
+            <h3>新手第一周：把信任值养到中段再谈鸡米饭</h3>
+            <p>很多玩家开局就急着递送鸡米饭，结果饱腹值过高、亲密值原地不动。这一篇拆解前五个事件的推荐顺序，以及为什么痒感阶段要等信任值到位再推进。</p>
+            <div class="post-actions">
+              <button class="act like" type="button" data-count="128">♡ 128</button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="解析" data-key="痒感阶段 情绪窗口 轮换 数值 机制">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=80" alt="痒感阶段与情绪窗口数值轮换机制解析配图" loading="lazy">
+          <div class="post-body">
+            <span class="meta">解析 · 2026年11月28日</span>
+            <h3>痒感阶段为什么会被“锁住”？情绪窗口全解析</h3>
+            <p>痒感推进失败通常不是操作问题，而是情绪值没有落在中段区间。文章给出三个时段的实测曲线，并说明轮换节奏对效率的影响。</p>
+            <div class="post-actions">
+              <button class="act like" type="button" data-count="96">♡ 96</button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="配方" data-key="鸡米饭 配方 隐藏 解锁 菌菇 姜黄">
+          <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=800&q=80" alt="八款鸡米饭配方与隐藏配方解锁条件配图" loading="lazy">
+          <div class="post-body">
+            <span class="meta">配方 · 2026年11月21日</span>
+            <h3>八款鸡米饭配方梯度表，附两款隐藏配方条件</h3>
+            <p>基础三款负责稳定饱腹，进阶三款抬升安心感，隐藏款则绑定特定情绪窗口。文末附一份轮换表，避免连续同款触发腻味修正。</p>
+            <div class="post-actions">
+              <button class="act like" type="button" data-count="173">♡ 173</button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="体验" data-key="角色扮演 沙盒 慢热 陪伴 回档">
+          <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=800&q=80" alt="角色扮演沙盒慢热陪伴体验记录配图" loading="lazy">
+          <div class="post-body">
+            <span class="meta">体验 · 2026年11月14日</span>
+            <h3>慢热路线的三十天：陪伴比数值更管用</h3>
+            <p>一位玩家记录了完全不看数值、只按角色反馈推进的三十天。结果信任值自然爬到高段，鸡米饭配方也在不知不觉中全部解锁。</p>
+            <div class="post-actions">
+              <button class="act like" type="button" data-count="61">♡ 61</button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="攻略" data-key="回档 场景 隐藏 深层 分支">
+          <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=800&q=80" alt="深层场景开启条件与回档策略攻略配图" loading="lazy">
+          <div class="post-body">
+            <span class="meta">攻略 · 2026年11月6日</span>
+            <h3>深层场景解锁：亲密值与厨艺值同时达标的走法</h3>
+            <p>深层场景要求两条数值同时越线，因此中段最容易卡住。这里给出两条互补路径，并说明在哪个节点用回档能省下一整轮时间。</p>
+            <div class="post-actions">
+              <button class="act like" type="button" data-count="142">♡ 142</button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="解析" data-key="边界 暂停 温柔 边界设计 节奏">
+          <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=800&q=80" alt="养成交互边界与暂停机制设计解析配图" loading="lazy">
+          <div class="post-body">
+            <span class="meta">解析 · 2026年10月30日</span>
+            <h3>温和边界是怎么设计出来的：暂停与回档的逻辑</h3>
+            <p>系统把“可中断”放在最高优先级，暂停即写入存档、回档不限次数。这种设计让角色扮演沙盒养成的节奏更接近散步而非冲刺。</p>
+            <div class="post-actions">
+              <button class="act like" type="button" data-count="84">♡ 84</button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的内容，换个关键词或标签试试。</div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ</div>
+        <h2>常见问答</h2>
+        <p>关于诱受菊花痒养成系统鸡米饭，新玩家问得最多的几个问题整理如下。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>鸡米饭在系统里到底是道具还是剧情？</summary>
+          <p>两者都是。它同时承担饱腹值补给、情绪基线抬升与对话触发三重作用，因此被设计成养成的核心枢纽，而不是普通消耗品。</p>
+        </details>
+        <details>
+          <summary>痒感阶段推进不动怎么办？</summary>
+          <p>先检查信任值是否达标，再确认情绪值是否处在中段窗口。若两者都正常，通常是连续同类互动触发了疲劳修正，轮换一次鸡米饭补给即可恢复。</p>
+        </details>
+        <details>
+          <summary>回档会丢失已解锁的内容吗？</summary>
+          <p>不会。回档仅回到最近的某个关键节点，已解锁的鸡米饭配方、场景与对话记录都会完整保留，可以放心反复尝试不同分支。</p>
+        </details>
+        <details>
+          <summary>一天需要玩多久才合适？</summary>
+          <p>系统没有强制在线时长，单次十五到二十分钟就能推进一个完整事件。中途退出会自动保存，第二天继续即可，不需要刻意补进度。</p>
+        </details>
+        <details>
+          <summary>隐藏配方为什么一直提示条件不足？</summary>
+          <p>两款隐藏配方需要在特定情绪窗口下制作，且对厨艺值有门槛。烹饪界面上的暗色提示会提示大致方向，稳定情绪值后多试几次即可触发。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>诱受菊花痒养成系统鸡米饭</h4>
+        <p>以角色状态、互动反馈与鸡米饭补给为核心的轻量沙盒养成系统，强调温和节奏与可随时暂停的体验设计。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">系统简介</a></li>
+          <li><a href="#rules">养成规则</a></li>
+          <li><a href="#route">成长路线</a></li>
+          <li><a href="#jimifan">鸡米饭机制</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更多</h4>
+        <ul>
+          <li><a href="#entries">内容库</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#" id="copyLink">复制本页链接</a></li>
+          <li><a href="#" id="submitEntry">投稿入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2026 诱受菊花痒养成系统鸡米饭 · 角色扮演沙盒养成 · 鸡米饭系统玩法攻略
+      <p class="disclaimer">本站内容为虚构设定下的玩法介绍与体验记录，仅用于演示响应式网页设计与前端交互，请理性看待。</p>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>分享你的养成路线与鸡米饭搭配经验，通过后会被收入内容库。</p>
+    <label for="modalName" class="skip">昵称</label>
+    <input id="modalName" type="text" placeholder="你的昵称">
+    <label for="modalMsg" class="skip">内容概要</label>
+    <textarea id="modalMsg" rows="4" placeholder="一句话概括你的投稿内容…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost btn-sm" type="button" id="modalCancel" style="color:#4a3c58;border-color:#e3d8ec">取消</button>
+      <button class="btn btn-primary btn-sm" type="button" id="modalOk">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=760){siteNav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}
+    });
+  });
+
+  /* 导航高亮 */
+  var navLinks=Array.prototype.slice.call(siteNav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function highlight(){
+    var pos=window.scrollY+140,current=sections[0];
+    sections.forEach(function(s){if(s.offsetTop<=pos)current=s;});
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+current.id);
+    });
+  }
+  window.addEventListener('scroll',highlight,{passive:true});
+  highlight();
+
+  /* Toast */
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(e){
+    e.preventDefault();
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var t=document.createElement('textarea');t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 投稿弹窗 */
+  var modalMask=document.getElementById('modalMask');
+  function openModal(){modalMask.classList.add('show');document.getElementById('modalName').focus();}
+  function closeModal(){modalMask.classList.remove('show');}
+  document.getElementById('submitEntry').addEventListener('click',function(e){e.preventDefault();openModal();});
+  document.getElementById('modalCancel').addEventListener('click',closeModal);
+  document.getElementById('modalOk').addEventListener('click',function(){
+    var n=document.getElementById('modalName').value.trim();
+    var m=document.getElementById('modalMsg').value.trim();
+    closeModal();
+    showToast(n&&m?'投稿已提交，感谢 '+n+' 的分享':'请填写昵称与内容概要后再提交');
+  });
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modalMask.classList.contains('show'))closeModal();});
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.dataset.count,10);
+      var on=btn.classList.toggle('liked');
+      btn.textContent=(on?'♥ ':'♡ ')+(on?base+1:base);
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+    });
+  });
+
+  /* 搜索 + 标签筛选 */
+  var input=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('#chips .chip');
+  var posts=Array.prototype.slice.call(document.querySelectorAll('#posts .post'));
+  var hint=document.getElementById('resultHint');
+  var noResult=document.getElementById('noResult');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=input.value.trim().toLowerCase();
+    var shown=0;
+    posts.forEach(function(p){
+      var tagOk=activeTag==='all'||p.dataset.tag===activeTag;
+      var text=(p.dataset.key+' '+p.textContent).toLowerCase();
+      var qOk=q===''||text.indexOf(q)>-1;
+      var ok=tagOk&&qOk;
+      p.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    hint.textContent='共 '+shown+' 条内容'+(q?'（关键词：'+input.value.trim()+'）':'')+(activeTag!=='all'?'｜标签：'+activeTag:'');
+    noResult.classList.toggle('show',shown===0);
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('on');});
+      c.classList.add('on');
+      activeTag=c.dataset.tag;
+      applyFilter();
+    });
+  });
+  input.addEventListener('input',applyFilter);
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    if(input.value.trim()===''){showToast('请输入要搜索的关键词');}
+  });
+  input.addEventListener('keydown',function(e){if(e.key==='Enter'){applyFilter();}});
+  applyFilter();
+})();
+</script>
+</body>
+</html>
